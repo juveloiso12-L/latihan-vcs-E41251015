@@ -1,8 +1,8 @@
-# Latihan Version Control - [Ahmad Nuzulur Rozaq]
+# Latihan Version Control - [Juve Loiso Novelino]
 
 ## Informasi Mahasiswa
-- **Nama:** Ahmad Nuzulur Rozaq
-- **NIM:** E41251107
+- **Nama:** Juve Loiso Novelino 
+- **NIM:** E41251015
 - **Kelas:** Golongan C
 - **Mata Kuliah:** Standarisasi Coding
 
